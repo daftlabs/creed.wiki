@@ -84,8 +84,6 @@ You can tell your terminal session is connected to the virtual machine because y
 
 vagrant@vagrant:~$
 
-(The remainder of the steps are not necessary if the site is a WordPress site.)
-
 7. Change into the directory on the virtual server that is automatically synced with the branch you created:
 	  `cd /var/www/golavender.github.io`
 
