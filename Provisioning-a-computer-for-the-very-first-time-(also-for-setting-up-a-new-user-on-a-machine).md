@@ -84,12 +84,14 @@ You can tell your terminal session is connected to the virtual machine because y
 
 vagrant@vagrant:~$
 
-7. Change into the directory on the virtual server that is automatically synced with the branch you created:
+7a. Change into the directory on the virtual server that is automatically synced with the branch you created:
 	  `cd /var/www/golavender.github.io`
 
 (Vagrantfile told Vagrant to create the /var/www file on the virtual server.) 
 
-8. Launch grunt:
+7b. If you are working with a Laravel project and a mySQL database, you will want to run your php artisan migrate command here to set up your local database.
+
+7c. If there is a grunt file on your project, launch grunt:
 	`grunt watch`
 
 The command line will look like this:
