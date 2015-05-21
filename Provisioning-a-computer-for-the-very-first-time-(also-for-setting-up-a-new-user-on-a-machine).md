@@ -60,8 +60,9 @@ https://help.github.com/articles/generating-ssh-keys/)
 	`cd code`
 
 3. Clone the git repository to that directory:
-	`git clone --recursive git@github.com:golavender.github.io.git `
-        This loads the entire branch, including master and development source to your computer. If that doesn't work, try: `git clone git@github.com:golavender/golavender.github.io.git --recursive` 
+	`git clone --recursive git@github.com:daftlabs/<project_name>.git `
+        This loads the entire branch, including master and development source to your computer. If that doesn't work, try: `git clone git@github.com:daftlabs/<project_name>.git --recursive` 
+
 
 4. CRITICAL STEP: create your own branch of code off of the development branch to work on.
 
@@ -85,7 +86,7 @@ You can tell your terminal session is connected to the virtual machine because y
 vagrant@vagrant:~$
 
 7a. Change into the directory on the virtual server that is automatically synced with the branch you created:
-	  `cd /var/www/golavender.github.io`
+	  `cd /var/www/<project_name>`
 
 (Vagrantfile told Vagrant to create the /var/www file on the virtual server.) 
 
@@ -96,14 +97,14 @@ vagrant@vagrant:~$
 
 The command line will look like this:
 
-vagrant@vagrant:/var/www/golavender.github.io$ grunt
+vagrant@vagrant:/var/www/<project_name>$ grunt
 
 The response will let you know grunt is up and running and you are ready to work:
 
 Running "exec:lavender" (exec) task
 
 Done, without errors.
-vagrant@vagrant:/var/www/golavender.github.io$ grunt watch
+vagrant@vagrant:/var/www/<project_name>$ grunt watch
 Running "watch" task
 Waiting...
 
@@ -121,4 +122,3 @@ You are then able to refresh your web page served on the virtual server and see 
 Here are some tips for Vagrant:
 
 You establish communications with the server by using the "vagrant ssh" command. When finished using a server, or if there are problems with its functioning or configuration, you can "vagrant destroy" it. Since its a virtual machine, it is often more efficient to simply destroy and relaunch a new instance if you have a problem.
-
