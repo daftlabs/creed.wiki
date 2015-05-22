@@ -127,7 +127,7 @@ You establish communications with the server by using the "vagrant ssh" command.
 
 Don't push to master! Do step 4 above, and git checkout your own branch to work on. If, however, you screw up and do push to master: 
 
-git reset HEAD~1
-git push -f
+`git reset HEAD~1`
+`git push -f`
 
 ...should fix your screw-up. 
