@@ -123,9 +123,9 @@ You are then able to refresh your web page served on the virtual server and see 
 
 You establish communications with the server by using the "vagrant ssh" command. When finished using a server, or if there are problems with its functioning or configuration, you can "vagrant destroy" it. Since its a virtual machine, it is often more efficient to simply destroy and relaunch a new instance if you have a problem.
 
-### Here's a handy git tip:
+### In case of Git emergency:
 
-Don't push to master! Follow step 4 above, and git checkout your own branch to work on. If, however, you screw up and do push to master: 
+Follow step 4 above, and git checkout your own branch to work on. If, however, you screw up and do push to master: 
 
 `git reset HEAD~1`
 
