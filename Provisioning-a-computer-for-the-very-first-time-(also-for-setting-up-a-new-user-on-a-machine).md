@@ -125,7 +125,7 @@ You establish communications with the server by using the "vagrant ssh" command.
 
 ### Here's a handy git tip:
 
-Don't push to master! Do step 4 above, and git checkout your own branch to work on. If, however, you screw up and do push to master: 
+Don't push to master! Follow step 4 above, and git checkout your own branch to work on. If, however, you screw up and do push to master: 
 
 `git reset HEAD~1`
 
@@ -135,4 +135,10 @@ HEAD is just a pointer to the latest commit. When you do a git reset HEAD~1, you
 
 Usually, git push refuses to update a remote ref that is not an ancestor of the local ref used to overwrite it. This -f or "force" flag disables this check, and can cause the remote repository to lose commits; use it with care.
 
-Make good choices: git checkout your own branch. 
+Finally, if you must code on master, you must wear the blue cowboy hat. 
+
+Until you've survived many rodeos, you have not yet earned the right to wear the blue cowboy hat. 
+
+Make good choices: mamas don't let their babies grow up to be cowboys.
+
+Git checkout your own branch. 
