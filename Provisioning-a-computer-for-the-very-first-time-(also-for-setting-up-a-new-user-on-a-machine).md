@@ -16,6 +16,8 @@ Vagrant is a provisioning software that creates a virtual server to run on the v
 
 Download Vagrant here:
 
+**Don't use apt or any other package managers. They're usually a few versions behind, and cause hard-to-debug errors.**
+
 http://www.vagrantup.com/downloads.html
 
 Install Vagrant. You do not need to configure it. It will be automagically configured when you "vagrant up."
