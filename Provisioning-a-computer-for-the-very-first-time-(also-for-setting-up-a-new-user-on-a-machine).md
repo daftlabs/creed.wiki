@@ -115,12 +115,12 @@ The command line will look like this:
 
 The response will let you know grunt is up and running and you are ready to work:
 
-`Running "exec:lavender" (exec) task
+`Running "exec:lavender" (exec) task`
 
-Done, without errors.
-vagrant@vagrant:/var/www/<project_name>$ grunt watch
-Running "watch" task
-Waiting...`
+`Done, without errors.`
+`vagrant@vagrant:/var/www/<project_name>$ grunt watch`
+`Running "watch" task`
+`Waiting...`
 
 Grunt is the application that watches any changes you make in your Lavender code and ultimately compiles those to .html files that are read by the browser. It does all the grunt-work in the background as you edit your files, and automatically recompiles the Lavender code into .html each time you make a change. It will confirm the change in a terminal session connected to the virtual machine with a message like so:
 
