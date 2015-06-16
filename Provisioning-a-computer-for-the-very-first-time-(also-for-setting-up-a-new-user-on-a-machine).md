@@ -94,7 +94,11 @@ vagrant@vagrant:~$
 
  `composer dump-autoload` 
 
-to initiate the classes for your project. 
+to load any of the Laravel packages listed in your project's composer.json file.
+
+Expected response:
+
+ `Generating autoload files`
 
 7c. If you are working with a Laravel project and a mySQL database, you will want to run:
 
@@ -107,24 +111,24 @@ to set up your local database.
 
 The command line will look like this:
 
-vagrant@vagrant:/var/www/<project_name>$ grunt
+`vagrant@vagrant:/var/www/<project_name>$ grunt`
 
 The response will let you know grunt is up and running and you are ready to work:
 
-Running "exec:lavender" (exec) task
+`Running "exec:lavender" (exec) task
 
 Done, without errors.
 vagrant@vagrant:/var/www/<project_name>$ grunt watch
 Running "watch" task
-Waiting...
+Waiting...`
 
 Grunt is the application that watches any changes you make in your Lavender code and ultimately compiles those to .html files that are read by the browser. It does all the grunt-work in the background as you edit your files, and automatically recompiles the Lavender code into .html each time you make a change. It will confirm the change in a terminal session connected to the virtual machine with a message like so:
 
->> File "views/index.lavender" changed.
+`>> File "views/index.lavender" changed.`
 
 ...and then compile the changes into .html like so:
 
-Running "exec:lavender" (exec) task
+`Running "exec:lavender" (exec) task`
 
 You are then able to refresh your web page served on the virtual server and see the changes in situ. 
 
