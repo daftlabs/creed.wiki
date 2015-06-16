@@ -90,9 +90,19 @@ vagrant@vagrant:~$
 
 (Vagrantfile told Vagrant to create the /var/www file on the virtual server.) 
 
-7b. If you are working with a Laravel project and a mySQL database, you will want to run your php artisan migrate command here to set up your local database.
+7b. If you are working with a Laravel project, you will need to run:
 
-7c. If there is a grunt file on your project, launch grunt:
+ `composer dump-autoload` 
+
+to initiate the classes for your project. 
+
+7c. If you are working with a Laravel project and a mySQL database, you will want to run:
+
+`php artisan migrate` 
+
+to set up your local database.
+
+7d. If there is a grunt file on your project, launch grunt:
 	`grunt watch`
 
 The command line will look like this:
