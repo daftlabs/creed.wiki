@@ -21,7 +21,7 @@ ProTip: Any non trivial change is probably going to require some tests. You did 
 
 3. Push your branch to Github. When you are working from a newly created branch, you'll have to:
 
- `$ ``git push --set-upstream origin <your_new_branch_name`
+ `$ ``git push --set-upstream origin <your_new_branch_name>`
 
 ProTip: Make sure your commit messages are useful. Any developer will be able to see what you did by generating a diff, but sometimes it’s hard to tell why your change was necessary, so make sure to address that. There is optional Pivotal Tracker integration support available. If you reference the pivotal tracker id in your commit message, it will automagically show up in the pivotal tracker activity history._ [http://pivotallabs.com/level-up-your-development-workflow-with-github-pivotal-tracker/](http://pivotallabs.com/level-up-your-development-workflow-with-github-pivotal-tracker/)
 
