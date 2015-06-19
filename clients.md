@@ -1,0 +1,6 @@
+- sprints are a week long
+- minimum sprint size is 10pts
+- daftlabs makes up maximum sprint size based on available resources, this is more or less non-negotiable
+- ideally there is one client meeting per sprint where new ideas are distilled down to stories and added to the icebox. the same meeting can also be used to re-prioritize any work in the backlog and add anything that has points to the backlog
+- after new stories are added to the icebox developers will assign points to them. it should be generally expected that adding a new story and getting it in the backlog will take 2 meetings, one to add the story, and another to prioritize it after points are assigned.
+- sprint frequency is mostly dictated by client budget (obviously size of sprint is also a factor, which daftlabs has some influence in)
