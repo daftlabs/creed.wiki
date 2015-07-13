@@ -17,7 +17,7 @@ IP address, a space, and "wordpress.dev" E.g.: `33.33.33.8 wordpress.dev`
 4. To connect to your local DB, ensure you have `vagrant up`'ed, then use Sequel Pro with the following connection settings:
 
 DB Host: `127.0.0.1`
-User: `wordpress`
+User: `root` (or `wordpress`)
 Password: `insecure`
 SSH Host: (the IP for your vagrant instance)
 SSH User: `vagrant`
