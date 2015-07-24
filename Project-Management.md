@@ -79,7 +79,7 @@ The project owner has reviewed the story and rejected its completeness. The stor
 
 [http://blog.8thlight.com/uncle-bob/2013/03/05/TheStartUpTrap.html](http://blog.8thlight.com/uncle-bob/2013/03/05/TheStartUpTrap.html)
 
-## Provisioning a server with Chef and ec2
+## Creating a server with Chef and ec2
 
 <pre>
 knife ec2 server create
