@@ -71,13 +71,13 @@ The project owner has reviewed the story and signed off on its completeness.
 The project owner has reviewed the story and rejected its completeness. The story is now in a equivalent state of Estimated, and the process continues again from there.
 
 ## Read/Watch These!
-[http://c2.com/cgi/wiki?FixBugsFirst](http://c2.com/cgi/wiki?FixBugsFirst)
+[Fix Bugs First](http://c2.com/cgi/wiki?FixBugsFirst)
 
-[https://www.pivotaltracker.com/help/gettingstarted](https://www.pivotaltracker.com/help/gettingstarted)
+[Pivotal Tracker Getting Started](https://www.pivotaltracker.com/help/gettingstarted)
 
-[https://www.youtube.com/watch?v=bzCZysm5lG8](https://www.youtube.com/watch?v=bzCZysm5lG8)
+[Introduction to the Concepts of Pivotal Tracker](https://www.youtube.com/watch?v=bzCZysm5lG8)
 
-[http://blog.8thlight.com/uncle-bob/2013/03/05/TheStartUpTrap.html](http://blog.8thlight.com/uncle-bob/2013/03/05/TheStartUpTrap.html)
+[The Startup Trap](http://blog.8thlight.com/uncle-bob/2013/03/05/TheStartUpTrap.html)
 
 ## Creating a server with Chef and ec2
 
