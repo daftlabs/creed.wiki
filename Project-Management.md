@@ -78,3 +78,19 @@ The project owner has reviewed the story and rejected its completeness. The stor
 [https://www.youtube.com/watch?v=bzCZysm5lG8](https://www.youtube.com/watch?v=bzCZysm5lG8)
 
 [http://blog.8thlight.com/uncle-bob/2013/03/05/TheStartUpTrap.html](http://blog.8thlight.com/uncle-bob/2013/03/05/TheStartUpTrap.html)
+
+## Provisioning a server with Chef and ec2
+
+<pre>
+knife ec2 server create
+-i ~/.ssh/organization-validator.pem
+-r "recipe[organization]"
+--region us-east-1
+-I ami-########
+-x ubuntu
+-G default
+-N environment.web.1
+-S organization-validator
+-E environment
+-f m3.medium
+</pre>
