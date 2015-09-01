@@ -1,4 +1,4 @@
-###installation
+###installation (deprecated)
 
 - install [boot2docker](https://github.com/boot2docker/osx-installer/releases)
 - install [docker compose](https://docs.docker.com/compose/install/)
