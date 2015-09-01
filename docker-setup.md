@@ -13,8 +13,9 @@ Now docker uses docker-toolbox (https://www.docker.com/toolbox).
 - run 'docker-machine create -d virtualbox boot2docker-vm' creates the VM
 - run 'docker-machine env boot2docker-vm' this will list the details of the newly created VM
 - run 'eval "$(docker-machine env boot2docker-vm)"' to set your ssh client credentials
-- clone the repo your working in
+- clone the repo your working in (make sure you include all of the submodules)
 - from the root of the directory run 'docker-compose up' this will build the project in your VM
+- run 'docker-compose run web composer install'
 
 ###docker compose basics
 
