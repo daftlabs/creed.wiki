@@ -6,11 +6,22 @@
 - run `boot2docker start` to start the vm and docker service. when this is done it'll yell at you about some environment variables, add them to your `~/.bash_profile`.
 - clone the repo you're working in, from the project root run `docker-compose up` this will build your images if necessary and run them.
 
+##after deprecation of boot2docker
+
+Now docker uses docker-toolbox (https://www.docker.com/toolbox).
+
+- run 'docker-machine create -d virtualbox boot2docker-vm' creates the VM
+- run 'docker-machine env boot2docker-vm' this will list the details of the newly created VM
+- run 'eval "$(docker-machine env boot2docker-vm)"' to set your ssh client credentials
+- clone the repo your working in
+- from the root of the directory run 'docker-compose up' this will build the project in your VM
+
 ###docker compose basics
 
 - if your environment gets weird you can rebuild it at any time by running `docker-compose build`
 - to run a command in the docker container run `docker-compose run web <command>` (i'm assuming the default container is named 'web', it may not be)
 - you can also run `docker-compose run web /bin/bash` and you've basically logged into the container
+-- or 'docker-machine ssh boot2docker-vm'
 - all the credentials for development will be in the `docker-compose.yml`
 
 ###caveats
