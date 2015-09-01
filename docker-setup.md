@@ -1,12 +1,12 @@
 ###installation 
 
-****(deprecated)****
+*(deprecated)*
 - install [boot2docker](https://github.com/boot2docker/osx-installer/releases)
 - install [docker compose](https://docs.docker.com/compose/install/)
 - run `boot2docker init` to create a host docker vm (osx doesn't support docker)
 - run `boot2docker start` to start the vm and docker service. when this is done it'll yell at you about some environment variables, add them to your `~/.bash_profile`.
 - clone the repo you're working in, from the project root run `docker-compose up` this will build your images if necessary and run them.
-********************
+*(end deprecation)*
 
 Now docker uses docker-toolbox (https://www.docker.com/toolbox).
 
