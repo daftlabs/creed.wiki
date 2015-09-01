@@ -6,7 +6,7 @@
 - run `boot2docker start` to start the vm and docker service. when this is done it'll yell at you about some environment variables, add them to your `~/.bash_profile`.
 - clone the repo you're working in, from the project root run `docker-compose up` this will build your images if necessary and run them.
 
-##after deprecation of boot2docker
+#####after deprecation of boot2docker
 
 Now docker uses docker-toolbox (https://www.docker.com/toolbox).
 
