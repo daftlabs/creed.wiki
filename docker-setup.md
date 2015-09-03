@@ -17,13 +17,19 @@ Now docker uses docker-toolbox (https://www.docker.com/toolbox).
 - clone the repo your working in (make sure you include all of the submodules)
 - from the root of the directory run 'docker-compose up' this will build the project in your VM
 - run 'docker-compose run web composer install'
+- Enter the docker container with code 'docker-compose run web /bin/bash'
+    - run 'php artisan migrate'
+        - if missing database, create one with MySQL client, then run again
+    - run 'npm install'
+    - run 'grunt'
+
 
 ###docker compose basics
 
 - if your environment gets weird you can rebuild it at any time by running `docker-compose build`
 - to run a command in the docker container run `docker-compose run web <command>` (i'm assuming the default container is named 'web', it may not be)
-- you can also run `docker-compose run web /bin/bash` and you've basically logged into the container
-    - or 'docker-machine ssh boot2docker-vm'
+- you can also run `docker-compose run web /bin/bash` and you've basically logged into the container with code
+    - or 'docker-machine ssh boot2docker-vm' will give you ssh access to the container
 - all the credentials for development will be in the `docker-compose.yml`
 
 ###caveats
