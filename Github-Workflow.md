@@ -2,9 +2,11 @@ At Daft Labs we use a Github Workflow for all projects where we administer the p
 
 1. `$ ``git clone git@github.com:daftlabs/<project_name>.git`
 2. `$ ``git submodule update --init --recursive`
-3. `$ ``vagrant up`
+3. `$ ``vagrant up` *
 
 We use vagrant and chef for provisioning development servers, so make sure you have the following dependencies installed on your machine.
+
+(*) We now use docker instead of vagrant for several projects: see the docker setup page in this wiki.
 
 * virtualbox
 * vagrant
