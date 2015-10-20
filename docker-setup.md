@@ -21,7 +21,7 @@ Now docker uses docker-toolbox (https://www.docker.com/toolbox).
 - if your environment gets weird you can rebuild it at any time by running `docker-compose build`
 - to run a command in the docker container run `docker-compose run web <command>` (i'm assuming the default container is named 'web', it may not be)
 - you can also run `docker-compose run web /bin/bash` and you've basically logged into the container with code
-    - or `docker-machine ssh boot2docker-vm` will give you ssh access to the container
+    - or `docker-machine ssh default` will give you ssh access to the container
 - all the credentials for development will be in the `docker-compose.yml`
 
 ###caveats
