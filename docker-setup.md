@@ -16,6 +16,7 @@ Now docker uses docker-toolbox (https://www.docker.com/toolbox).
 - run `eval "$(docker-machine env boot2docker-vm)"` to set your ssh client credentials
 - clone the repo you're working in (make sure you include all of the submodules)
 - from the root of the directory run `docker-compose up` this will build the project in your VM
+-**On your initial setup, you might get an error here depending on how the Dockerfile is set up. That's ok. Consult your project ReadMe. Move on if there are no additional steps.**
 - run `docker-compose run web composer install`
 - Enter the docker container with code `docker-compose run web /bin/bash`
     - run `php artisan migrate`
