@@ -6,13 +6,12 @@ Now docker uses docker-toolbox (https://www.docker.com/toolbox).
 - run `docker-machine env default` this will list the details of the newly created VM copy the export statements that are output to your `~/.bash_profile`
 - clone the repo you're working in (make sure you include all of the submodules)
 - from the root of the directory run `docker-compose up` this will build the project in your VM
-- **On your initial setup, you might get an error here depending on how the Dockerfile is set up. That's ok. Consult your project ReadMe. Move on if there are no additional steps.**
-- run `docker-compose run web composer install`
-- Enter the docker container with code `docker-compose run web /bin/bash`
-    - run `php artisan migrate`
-        - if missing database, create one with MySQL client, then run again
-    - run `npm install`
-    - run `grunt`
+  - **`docker-compose up` runs in the foreground and must be left running for your environment to be active, because most applications are set up to expose port 80, you will only be able to run one at a time.**
+- on a fresh repository you will probably have to run one or all of
+  - run `docker-compose run web composer install`
+  - run `docker-compose run web npm install`
+  - run `docker-compose run web bower install`
+  - run `docker-compose run web grunt`
 
 
 ###docker compose basics
