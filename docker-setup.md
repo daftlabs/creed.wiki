@@ -11,6 +11,7 @@ Now docker uses docker-toolbox (https://www.docker.com/toolbox).
   - run `docker-compose run web composer install`
   - run `docker-compose run web npm install`
   - run `docker-compose run web bower install`
+      **You may need to append '--allow-root' to get bower to install**
   - run `docker-compose run web grunt`
   - you probably saw all these run during the build, because of that composer may rate limit you - follow the instructions to set an oauth token to get around the rate limit.
     - everything has to run twice because shared folders, get over it
