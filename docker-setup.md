@@ -1,6 +1,6 @@
 ###installation 
 
-Now docker uses docker-toolbox (https://www.docker.com/toolbox).
+get some docker-toolbox (https://www.docker.com/toolbox).
 
 - run `docker-machine create default` creates the VM
 - run `docker-machine env default` this will list the details of the newly created VM copy the export statements that are output to your `~/.bash_profile`
