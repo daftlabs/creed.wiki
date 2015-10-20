@@ -2,9 +2,8 @@
 
 Now docker uses docker-toolbox (https://www.docker.com/toolbox).
 
-- run `docker-machine create -d virtualbox boot2docker-vm` creates the VM
-- run `docker-machine env boot2docker-vm` this will list the details of the newly created VM
-- run `eval "$(docker-machine env boot2docker-vm)"` to set your ssh client credentials
+- run `docker-machine create default` creates the VM
+- run `docker-machine env default` this will list the details of the newly created VM copy the export statements that are output to your `~/.bash_profile`
 - clone the repo you're working in (make sure you include all of the submodules)
 - from the root of the directory run `docker-compose up` this will build the project in your VM
 - **On your initial setup, you might get an error here depending on how the Dockerfile is set up. That's ok. Consult your project ReadMe. Move on if there are no additional steps.**
