@@ -27,3 +27,12 @@ get some docker-toolbox (https://www.docker.com/toolbox).
 because of the way our dockerfiles and docker-compose configs are set up right now the file permissions need to be managed manually in development. the dockerfile will carefully set up all necessary permissions for the app to run when it builds, then when docker-compose sets up the shared folder for development it'll blow away all those files with the ones from your host filesystem. this is also why you need to run composer and npm again even though it runs during the build.
 
 tldr: if stuff is broken try `chmod -R 777` your `app/storage` or `storage` directory
+
+
+###LAN access
+
+turn off your docker machine vm
+run `VBoxManage modifyvm "default" --natpf1 "tcp-port8080,tcp,,8080,,80";`
+turn it back on again
+
+now you should be able to access the container from `localhost:8080` or from the lan using your host machine ip address.
