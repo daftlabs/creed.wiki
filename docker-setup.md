@@ -31,8 +31,8 @@ tldr: if stuff is broken try `chmod -R 777` your `app/storage` or `storage` dire
 
 ###LAN access
 
--turn off your docker machine vm
--run `VBoxManage modifyvm "default" --natpf1 "tcp-port8080,tcp,,8080,,80";`
--turn it back on again
+- turn off your docker machine vm
+- run `VBoxManage modifyvm "default" --natpf1 "tcp-port8080,tcp,,8080,,80";`
+- turn it back on again
 
 now you should be able to access the container from `localhost:8080` or from the lan using your host machine ip address.
