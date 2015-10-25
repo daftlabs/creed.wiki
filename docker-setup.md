@@ -13,6 +13,23 @@ get some docker-toolbox (https://www.docker.com/toolbox).
   - run `docker-compose run web bower install --allow-root`
   - run `docker-compose run web grunt`
 
+###Linux install
+ You will need Apparmor before you can install docker
+  - run 'sudo apt-get install apparmor lxc cgroup-lite'
+  - run 'sudo apt-get install docker.io'
+ Verify that your install worked
+  - run 'sudo service docker.io start'
+  - run 'sudo docker run hello-world'
+ Install Curl 
+  - run 'sudo apt-get install curl'
+ Use Curl to install Docker Machine
+  - run  'sudo curl -L https://github.com/docker/machine/releases/download/v0.4.0/docker-machine_linux-amd64 > /usr/local/bin/docker-machine' **You may need to run this as SU**
+ Make docker-machine executable
+  - run 'chmod +x /usr/local/bin/docker-machine'
+ Create your container
+  - run ' docker-machine create --driver=virtualbox default'
+ Follow instructions above from second line
+
 
 ###docker compose basics
 
