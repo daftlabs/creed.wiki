@@ -28,7 +28,7 @@ get some docker-toolbox (https://www.docker.com/toolbox).
  - Make docker-machine executable
   - run `chmod +x /usr/local/bin/docker-machine`
  - Use Curl to install Docker Compose
-  - run `"curl -L https://github.com/docker/compose/releases/download/VERSION_NUM/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose"` **Run as SU**
+  - run `curl -L https://github.com/docker/compose/releases/download/VERSION_NUM/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose` **Run as SU**
  - Make docker-compose executable
   - run `chmod +x /usr/local/bin/docker-compose`
  - Create your container
