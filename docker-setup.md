@@ -14,6 +14,7 @@ get some docker-toolbox (https://www.docker.com/toolbox).
   - run `docker-compose run web grunt`
 
 ###Linux install
+  - **These instructions are based on Linux Mint 17.2, YMMV with other distros**
  - You will need Apparmor before you can install docker
   - run `sudo apt-get install apparmor lxc cgroup-lite`
   - run `sudo apt-get install docker.io`
