@@ -30,6 +30,10 @@ git clone https://github.com/davidrios/jade-tmbundle Jade
 
 Then, in Sublime, open the file you want to work with and select View > Syntax > jade-tm bundle > Jade
 
+## Atom
+
+Atom is github's open source alternative to Sublime. It is very similar, but somewhat cleaner. The entire app is written in a web view, so plugins/extensions can be written in Javascipt.
+
 ## PHP Storm
 Pros:
 * Advanced meta information and insight into large codebase
