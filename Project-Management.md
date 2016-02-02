@@ -29,6 +29,22 @@ The more diligent you are, as a developer, at accurately estimating points and m
 
 Sometimes, during large pushes of development, additional developers will be added to a project to increase the velocity of a sprint for time sensitive features. During the sprint the velocity will rise higher than normal levels due to the increase in development power, so when the team size returns to a normal level, the velocity should be artificially lowered to compensate for accurate future planning.
 
+## Special Labels
+In general, labels can be added for a variety of reasons and new label names should be invented all of the time. To facilitate project management, some specific labels should be used consistently across projects and have specific meanings:
+
+`needs-design`; `needs-estimate`; `needs-breaking-down`;
+The story needs attention from the project's lead designer or project anchor. Project Anchors should use `needs-breaking-down` and `needs-design` labels on stories liberally in cases where stories are ill-defined or ill-scoped.
+
+`needs-pm`
+This story needs a project manager or product owner's attention — there is a question about requirements, cost, or feasibility. Please add a comment indicating the specific action or question requested.
+
+`blocked`
+This story is blocked on progress by one or more factors. Please add a comment indicating blocking factors. If the story depends on another story, please state this and link to that story in a comment.
+
+`urgent`
+This story is time sensitive. Please add a comment indicating the deadline and reason for urgency.
+
+
 ## Bugs
 Bugs are known issues with the project. Bugs are not worth points, because they technically don’t provide value to a project. They restore the project from negative business value to expected business value. Teams that are lax in following best practices and processes will find that bug fixing may take up the majority of their time, and their velocity will suffer. On the other hand, a team that can define stories that are small, easily understood, discussed before development begins, verifiable by the project owner or proxy, and covered with automated tests will find they are able to limit the amount of bugs that occur. We should always strive for the latter.
 
