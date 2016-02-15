@@ -24,11 +24,11 @@ get some docker-toolbox (https://www.docker.com/toolbox).
  - Install Curl 
   - run `sudo apt-get install curl`
  - Use Curl to install Docker Machine
-  - run  `sudo curl -L https://github.com/docker/machine/releases/download/v0.4.0/docker-machine_linux-amd64 > /usr/local/bin/docker-machine` **You may need to run this as SU**
+  - run `sudo curl -L https://github.com/docker/machine/releases/download/v0.4.0/docker-machine_linux-amd64 > /usr/local/bin/docker-machine` **You may need to run this as SU**
  - Make docker-machine executable
   - run `chmod +x /usr/local/bin/docker-machine`
  - Use Curl to install Docker Compose
-  - run `curl -L https://github.com/docker/compose/releases/download/VERSION_NUM/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose` **Run as SU**
+  - run the command listed at https://github.com/docker/compose/releases to install the latest version of compose **Run as SU**
  - Make docker-compose executable
   - run `chmod +x /usr/local/bin/docker-compose`
  - Create your container
