@@ -13,6 +13,14 @@ get some docker-toolbox (https://www.docker.com/toolbox).
   - run `docker-compose run web bower install --allow-root`
   - run `docker-compose run web grunt`
 
+###Removing
+
+Docker images being used by containers will need to be force removed; if removing everything, remove containers first
+
+- Remove all docker containers: docker rm $(docker ps -aq)
+- Remove all docker images: docker rmi $(docker images -q)
+
+
 ###Linux install
   - **These instructions are based on Linux Mint 17.2, YMMV with other distros**
  - You will need Apparmor before you can install docker
