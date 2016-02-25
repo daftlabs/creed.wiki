@@ -17,8 +17,8 @@ get some docker-toolbox (https://www.docker.com/toolbox).
 
 Docker images being used by containers will need to be force removed; if removing everything, remove containers first
 
-- Remove all docker containers: docker rm $(docker ps -aq)
-- Remove all docker images: docker rmi $(docker images -q)
+- Remove all docker containers: `docker rm $(docker ps -aq)`
+- Remove all docker images: `docker rmi $(docker images -q)`
 
 
 ###Linux install
