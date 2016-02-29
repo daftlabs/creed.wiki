@@ -17,6 +17,7 @@ get some docker-toolbox (https://www.docker.com/toolbox).
 
 Docker images being used by containers will need to be force removed; if removing everything, remove containers first
 
+- SSH into specific container docker exec -ti containerid /bin/bash
 - Remove all docker containers: `docker rm $(docker ps -aq)`
 - Remove all docker images: `docker rmi $(docker images -q)`
 - Stop all containers: `docker kill $(docker ps -q)`
