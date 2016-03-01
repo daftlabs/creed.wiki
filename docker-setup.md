@@ -24,9 +24,11 @@ Docker images being used by containers will need to be force removed; if removin
 
 ###Cool Aliases
 
-- alias drun="docker-compose run web"
-- alias dash="docker-compose run web /bin/bash"
-- alias dkill="docker kill \$(docker ps -q)"
+```
+alias drun="docker-compose run web"`
+alias dash="docker-compose run web /bin/bash"
+alias dkill="docker kill \$(docker ps -q)"
+```
 
 ###Linux install
   - **These instructions are based on Linux Mint 17.2, YMMV with other distros**
