@@ -19,3 +19,5 @@
  - Stay / BetterTouchTool
  - Harvest Desktop App
  - SourceTree (git GUI)
+
+## `.bash_profile` Tricks
