@@ -12,6 +12,9 @@
 
 ## Design Software
 *Listed elsewhere to include cloud-based tools*
+
+## Editors
+https://github.com/daftlabs/creed/wiki/Text-Editors-&-IDEs
  
 ## Helpful Mac OS X and Bash Tools
  - Homebrew (http://brew.sh/)
