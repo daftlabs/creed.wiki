@@ -25,7 +25,7 @@ Docker images being used by containers will need to be force removed; if removin
 ###Cool Aliases
 
 ```
-alias drun="docker-compose run web"`
+alias drun="docker-compose run web"
 alias dash="docker-compose run web /bin/bash"
 alias dkill="docker kill \$(docker ps -q)"
 ```
