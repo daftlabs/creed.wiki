@@ -14,3 +14,7 @@ For local development a number of options are available:
 1. `docker-compose up`
 2. Your wp-config.php file will be automatically generated. It should be git ignored to not overwrite the correct production config on WP Engine.
 3. Connect to the SQL database using Sequel Pro, the IP for your docker machine, and the credentials from the generated wp-config.php
+4. You may optionally establish a local domain for this site using your docker-machine IP and your `/etc/hosts/` file: `192.168.99.100 my-project.dev`
+
+## Setting up your database
+In either situation, you will want to import a database from a staging site using the WP Migrate DB plugin. Use your local development environment URL in the find and replace pattern, whether it is your docker-machine IP or a custom domain established in `/etc/hosts`
