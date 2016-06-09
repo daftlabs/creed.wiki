@@ -40,6 +40,6 @@ Client dependent, so ask your nearest project manager.
 ## Tips
 
 ```
-git branch --merged master | grep -v "\* master" | xargs -n 1 git branch -d`
+git branch --merged master | grep -v "\* master" | xargs -n 1 git branch -d
 ```
 Deletes all branches from Github that have already been merged into master.
