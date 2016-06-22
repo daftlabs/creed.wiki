@@ -2,16 +2,9 @@ At Daft Labs we use a Github Workflow for all projects where we administer the p
 
 1. `$ ``git clone git@github.com:daftlabs/<project_name>.git`
 2. `$ ``git submodule update --init --recursive`
-3. `$ ``vagrant up` *
+3. `$ ``docker-compose up`
 
-We use vagrant and chef for provisioning development servers, so make sure you have the following dependencies installed on your machine.
-
-(*) We now use docker instead of vagrant for several projects: see the docker setup page in this wiki.
-
-* virtualbox
-* vagrant
-* vagrant omnibus
-* _see [Provisioning a Computer for the First Time](https://github.com/daftlabs/creed/wiki/Provisioning-a-computer-for-the-very-first-time-(also-for-setting-up-a-new-user-on-a-machine))_
+*_see [Docker Setup](https://github.com/daftlabs/creed/wiki/docker-setup) to get docker setup
 
 1. Once you are ready to begin development on a story the first step is to grab the reference to the story from Pivotal Tracker. This will be the story ID. Make sure you are on the master branch of the project and then pull the latest remote changes. Branch off of master using the Pivotal Tracker ID as the branch name.
 
