@@ -42,3 +42,6 @@ Pros:
 Cons:
 * Busy default UI
 * Advanced features only available for PHP, SQL, JS, and markup.
+
+Tips:
+* http://stackoverflow.com/questions/12496669/code-reformatting-on-save-in-phpstorm
