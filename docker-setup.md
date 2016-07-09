@@ -67,6 +67,12 @@ because of the way our dockerfiles and docker-compose configs are set up right n
 
 tldr: if stuff is broken try `chmod -R 777` your `app/storage` or `storage` directory
 
+There is also a known issue that causes docker machines to go screwy when switching network connections. To resolve this, try:
+
+```
+$ docker-machine restart default
+$ eval $(docker-machine env default)
+```
 
 ###LAN access
 
