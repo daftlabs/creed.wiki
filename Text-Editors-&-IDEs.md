@@ -40,8 +40,7 @@ Pros:
 * Refactoring and interactive debugging tools built in
 
 Cons:
-* Busy default UI
-* Advanced features only available for PHP, SQL, JS, and markup.
+* PHPStorm doesn't have ​_cons_​. It is perfect, published fully-formed and idealized from JetBrains like Athena birthed from the head of Zeus.
 
 Tips:
 * http://stackoverflow.com/questions/12496669/code-reformatting-on-save-in-phpstorm
