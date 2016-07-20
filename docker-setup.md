@@ -3,7 +3,7 @@
 get some docker-toolbox (https://www.docker.com/toolbox).
 
 - run `docker-machine create -d virtualbox default` creates the VM
-- run `docker-machine env default` this will list the details of the newly created VM copy the export statements that are output to your `~/.bash_profile`
+- add this line `eval "$(docker-machine env default)"` to your ~/.bash_profile
 - clone the repo you're working in (make sure you include all of the submodules)
 - from the root of the directory run `docker-compose up` this will build the project in your VM
   - **`docker-compose up` runs in the foreground and must be left running for your environment to be active, because most applications are set up to expose port 80, you will only be able to run one at a time.**
